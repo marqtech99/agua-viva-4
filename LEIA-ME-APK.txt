@@ -1,0 +1,25 @@
+ÁGUA VIVA ANDROID — VERSÃO 4.0
+
+Projeto Android com conteúdo web local (WebView), baseado no pacote 4.0.
+
+Inclui nesta versão:
+- Leitor e ferramentas de estudo já presentes no protótipo.
+- Loja cristã demonstrativa com categorias, pesquisa, carrinho local e produtos ilustrativos.
+- Área inicial da Harpa Cristã com pesquisa de títulos de demonstração.
+- Área Bíblia em áudio com leitura sintetizada de Salmos 23 pela voz do aparelho.
+- Preferências e dados locais conforme implementados no protótipo.
+
+LIMITAÇÕES IMPORTANTES:
+- O conteúdo bíblico local completo é Salmos 23; não há Bíblia completa instalada.
+- A área Harpa é uma estrutura demonstrativa: não inclui letras integrais nem gravações oficiais.
+- O áudio bíblico é voz sintetizada pelo dispositivo, não narração gravada; neste pacote, o texto disponível para leitura é Salmos 23.
+- A loja é demonstrativa: produtos e preços são exemplos. Não há vendedores parceiros cadastrados, estoque real, frete, checkout ou meio de pagamento conectado.
+- Textos, traduções, letras e gravações adicionais devem ser incluídos somente com licenças ou permissões adequadas.
+
+COMPILAÇÃO:
+- Abra o repositório GitHub e envie o conteúdo desta pasta (incluindo .github) para a raiz da branch main.
+- O workflow Build APK executa automaticamente em push ou pode ser iniciado manualmente em Actions.
+- O APK debug será publicado como artefato chamado agua-viva-apk.
+
+Identificação Android preservada: br.com.aguaviva.app
+versionCode: 4 | versionName: 4.0
